@@ -46,7 +46,7 @@
     },
     {
       "title": "初音展覽",
-      "cat": "生活vlog",
+      "cat": "展覽",
       "yt": "7OAQS87jHsY",
       "dur": "00:26",
       "ratio": "9:16"
@@ -54,23 +54,37 @@
     {
       "ratio": "9:16",
       "title": "日本神社巡迴vlog",
-      "cat": "生活vlog",
+      "cat": "生活紀錄",
       "yt": "MhMwWkb1_I8?feature=share",
       "desc": "尾山神社",
       "dur": "00:39"
+    },
+    {
+      "title": "煦咖啡",
+      "cat": "探店旅宿",
+      "yt": "_4uFO6MSQVU",
+      "dur": "00:23",
+      "ratio": "9:16"
+    },
+    {
+      "title": "佐一茶屋",
+      "cat": "探店旅宿",
+      "yt": "e7HdGnluhTU",
+      "dur": "00:33",
+      "ratio": "9:16"
     },
     {
       "ratio": "9:16",
       "yt": "qXfahkGYg2Y?feature=share",
       "desc": "魚介人",
       "title": "日本探店vlog",
-      "cat": "生活vlog",
+      "cat": "探店旅宿",
       "dur": "00:41"
     },
     {
       "ratio": "9:16",
       "title": "咖啡廳探店",
-      "cat": "生活vlog",
+      "cat": "探店旅宿",
       "yt": "bGoxSi9lKyw?feature=share",
       "desc": "神諭咖啡",
       "dur": "00:35"
@@ -79,7 +93,7 @@
       "ratio": "9:16",
       "title": "日本轉蛋篇",
       "yt": "EJSmuKjFaug?feature=share",
-      "cat": "生活vlog",
+      "cat": "生活紀錄",
       "dur": "00:36"
     },
     {
